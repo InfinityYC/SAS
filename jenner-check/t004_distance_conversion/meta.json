@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_distance_conversion",
+  "source_file": "Import data and Basic statistics template.sas",
+  "source_blob_sha": "008fc00659bc4b50ef7072443ea23a03ebf1f8da",
+  "source_commit": "943cb0aeb9348b3f6c3384b5dd630596e77852a3",
+  "notes": "The template's 'Data Distance' unit-conversion DATA step (meter/cm), fully self-contained in the original file -- no substitution needed. Added a PROC PRINT so the run produces a visible listing."
+}

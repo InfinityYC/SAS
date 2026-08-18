@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_customer_freq",
+  "source_file": "Import data and Basic statistics template.sas",
+  "source_blob_sha": "008fc00659bc4b50ef7072443ea23a03ebf1f8da",
+  "source_commit": "943cb0aeb9348b3f6c3384b5dd630596e77852a3",
+  "notes": "Their PROC FREQ data=customer / table Age statement, run unmodified against the same mock 'customer' dataset used in t001 (substituted for the placeholder-path PROC IMPORT)."
+}
