@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T04:21:20Z",
+  "_captured_run_id": "r_a1d0fe30afef4a7ba31b61122c1c0930",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA Distance",
+    "NOTE: Wrote Distance (1 rows, 2 columns).",
+    "NOTE: PROC PRINT data=Distance",
+    "NOTE: PROC PRINT completed: 1 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

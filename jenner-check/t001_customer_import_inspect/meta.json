@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_customer_import_inspect",
+  "source_file": "Import data and Basic statistics template.sas",
+  "source_blob_sha": "008fc00659bc4b50ef7072443ea23a03ebf1f8da",
+  "source_commit": "943cb0aeb9348b3f6c3384b5dd630596e77852a3",
+  "notes": "Adapted the template's PROC PRINT(obs=50) + PROC CONTENTS inspection steps. The original PROC IMPORT reads a placeholder xlsx path not present in the repo; substituted a small inline DATA step building the 'customer' table (columns implied by the script's own references: Age via PROC FREQ/PROC UNIVARIATE, an implicit customer entity) with 10 mock rows. Print/Contents statements themselves are unmodified."
+}
